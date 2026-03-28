@@ -1,2 +1,2 @@
-# KCS-downtown-
+# index html
 A restaurant called KCS downtown located at Ho Ghana
